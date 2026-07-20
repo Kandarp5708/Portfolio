@@ -1,0 +1,40 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build-portfolio",
+			"type": "shell",
+			"command": "cmd /c \"set PATH=C:\\Program Files\\nodejs;%PATH% && cd /d c:\\Users\\vyask\\OneDrive\\Pictures\\Documents\\Desktop\\potfolio && npm run build\"",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-portfolio",
+			"type": "shell",
+			"command": "cmd.exe /c \"set PATH=C:\\Program Files\\nodejs;%PATH% && cd /d C:\\Users\\vyask\\OneDrive\\Pictures\\Documents\\Desktop\\potfolio && npm run build\"",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-portfolio",
+			"type": "shell",
+			"command": "cd 'c:\\Users\\vyask\\OneDrive\\Pictures\\Documents\\Desktop\\potfolio'; $env:Path = 'C:\\Program Files\\nodejs;' + $env:Path; npm run build",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-portfolio-2",
+			"type": "shell",
+			"command": "cd 'c:\\Users\\vyask\\OneDrive\\Pictures\\Documents\\Desktop\\potfolio'; $env:Path = 'C:\\Program Files\\nodejs;' + $env:Path; npm run build",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "build-portfolio-3",
+			"type": "shell",
+			"command": "cd 'c:\\Users\\vyask\\OneDrive\\Pictures\\Documents\\Desktop\\potfolio'; $env:Path = 'C:\\Program Files\\nodejs;' + $env:Path; & 'C:\\Program Files\\nodejs\\npm.cmd' run build",
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
